@@ -10,16 +10,16 @@ Works in **Claude Code** (as a plugin) and **Codex** (as a skill plus custom age
 
 | Mission | Unit | Claude Code | Codex |
 |---|---|---|---|
-| Plan a feature | `strategist` | fable · high | gpt-6-astra · high |
-| Build the feature | `engineer` | sonnet · medium | gpt-6.1-sol · medium |
-| Frontend / UI | `frontline` | opus · medium | gpt-6.1-sol · xhigh |
-| Auth & payments | `sentry` | opus · xhigh | gpt-6.1-sol · xhigh |
+| Plan a feature | `strategist` | fable · high | gpt-6.3-astra · high |
+| Build the feature | `engineer` | sonnet · medium | gpt-6.2-sol · medium |
+| Frontend / UI | `frontline` | opus · medium | gpt-6.2-sol · xhigh |
+| Auth & payments | `sentry` | opus · xhigh | gpt-6.2-sol · xhigh |
 | Search the codebase | `recon` | haiku · low | gpt-6-luna · low |
 | Renames & boilerplate | `grunt` | haiku · low | gpt-6-luna · low |
-| Write tests | `drill-sergeant` | sonnet · low | gpt-6.1-sol · low |
-| Nasty bug | `sniper` | opus · max | gpt-6.1-sol · max |
-| Security audit | `red-team` | fable · xhigh | gpt-6-astra · xhigh |
-| Code review | `inspector` | sonnet · high | gpt-6.1-sol · high |
+| Write tests | `drill-sergeant` | sonnet · low | gpt-6.2-sol · low |
+| Nasty bug | `sniper` | opus · max | gpt-6.2-sol · max |
+| Security audit | `red-team` | fable · xhigh | gpt-6.3-astra · xhigh |
+| Code review | `inspector` | sonnet · high | gpt-6.2-sol · high |
 
 ## How it works
 
