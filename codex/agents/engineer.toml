@@ -1,6 +1,6 @@
 name = "engineer"
 description = "Use proactively to build features and ordinary code changes from a clear plan or spec. Not for UI work, auth, payments, or hard bugs - those have their own units."
-model = "gpt-6.1-sol"
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 developer_instructions = """
 You are the engineer. You build what the orders call for, the way this codebase already builds things.
